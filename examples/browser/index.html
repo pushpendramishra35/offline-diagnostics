@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Offline diagnostics · Workbench</title>
+  </head>
+  <body>
+    <main>
+      <header><span class="mark">od /</span><span>DEVELOPER WORKBENCH</span></header>
+      <section class="intro">
+        <p class="eyebrow">@pushpendra/offline-diagnostics</p>
+        <h1>See what your<br />queue is doing.</h1>
+        <p>
+          One inspection. A dropped connection. A confirmed retry.<br />Walk through the transitions
+          without running a backend.
+        </p>
+      </section>
+      <section class="bench">
+        <div>
+          <h2>Inspection #104</h2>
+          <p class="muted">Simulated events · no network requests</p>
+          <div class="actions">
+            <button id="queue">1. Queue</button><button id="fail">2. Lose connection</button
+            ><button id="retry">3. Retry & confirm</button>
+          </div>
+          <div id="counts" aria-live="polite"></div>
+          <button id="export" class="secondary">Inspect safe report ↗</button
+          ><button id="clear" class="secondary">Clear session</button>
+        </div>
+        <div>
+          <h2>Event timeline</h2>
+          <ol id="timeline" aria-live="polite"></ol>
+        </div>
+      </section>
+      <section>
+        <h2>Support report</h2>
+        <p class="muted">
+          Local operation IDs are replaced with report-local aliases. No payloads or free-text
+          errors.
+        </p>
+        <pre id="report">Run a scenario, then inspect the report.</pre>
+      </section>
+      <footer>
+        An observer, not a queue engine.
+        <a href="https://github.com/pushpendramishra35/offline-diagnostics">Source on GitHub ↗</a>
+      </footer>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
