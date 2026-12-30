@@ -80,7 +80,7 @@ npm run test:coverage
 npm pack
 ```
 
-ESM, CommonJS and declarations ship in the tarball. Tests cover retention, state summaries, runtime validation, frozen snapshots, subscriber isolation, stall detection, and payload-free reports. See [FieldOps Mobile](https://github.com/pushpendramishra35/fieldops-mobile) for a persisted queue consumer.
+ESM, CommonJS and declarations ship in the tarball. Tests cover retention, state summaries, runtime validation, frozen snapshots, subscriber isolation, stall detection, and payload-free reports. See [FieldOps Mobile](https://pushpendramishra35.github.io/aboutme/demos/fieldops/) for a persisted queue consumer.
 
 ## Design choices
 
